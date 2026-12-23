@@ -40,8 +40,8 @@ See the [user guide](docs/user-guide.md) for more, or read [how scoring works](d
 ## Run locally
 
 ```bash
-git clone https://github.com/ivanimmanuel-dev/Group14F26-RoadMetrics.git
-cd Group14F26-RoadMetrics
+git clone https://github.com/ivanimmanuel-dev/RoadMetrics.git
+cd RoadMetrics
 npm ci
 ```
 
@@ -77,11 +77,6 @@ npx tsc --noEmit
 
 Tests live in `tests/core` for business logic and `tests/app` for screens and storage adapters.
 
-## Team
+## Contributors
 
-| Member | Contributions |
-| --- | --- |
-| Ivan Immanuel Shaji | Statistics, event detection, scoring, sharing, offline recovery verification, and integration. |
-| Rabeh Rabih | Authentication, profiles, database storage, and permissions. |
-| Leslie Dountio Lontsi | Recording, CSV test data, driving progress, trip deletion, staff activity, and validation. |
-| Navkirat Kaur | Mobile screens, navigation, route maps, and analysis views. |
+RoadMetrics was developed by [Ivan Immanuel Shaji](https://github.com/ivanimmanuel-dev), [Rabeh Rabih](https://github.com/Rabeh2007), [Leslie Dountio Lontsi](https://github.com/SashaLontsi), and [Navkirat Kaur](https://github.com/Navkiratkaur19).
